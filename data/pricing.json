@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T14:02:25Z",
+  "last_updated": "2026-12-22T14:00:12Z",
   "price_unit": "per_million_tokens",
   "sources": {
     "pricing": {
@@ -84,6 +84,21 @@
       "cache_read_price": 1.00,
       "batch_input_price": 5.00,
       "batch_output_price": 25.00,
+      "search_price": 0.010,
+      "search_free_tier": null
+    },
+    {
+      "name": "Claude Opus 5.6",
+      "provider": "anthropic",
+      "intelligence_score": 60.1,
+      "intelligence_score_provisional": true,
+      "input_price": 4.00,
+      "output_price": 20.00,
+      "context_window": 1000000,
+      "max_output": 128000,
+      "cache_read_price": 0.20,
+      "batch_input_price": 2.00,
+      "batch_output_price": 10.00,
       "search_price": 0.010,
       "search_free_tier": null
     },
@@ -519,6 +534,21 @@
       "batch_input_price": 0.625,
       "batch_output_price": 1.25,
       "search_price": 0.005,
+      "search_free_tier": null
+    },
+    {
+      "name": "Claude Sonnet 5.6",
+      "provider": "anthropic",
+      "intelligence_score": 55.7,
+      "intelligence_score_provisional": true,
+      "input_price": 2.00,
+      "output_price": 10.00,
+      "context_window": 1000000,
+      "max_output": 128000,
+      "cache_read_price": 0.10,
+      "batch_input_price": 1.00,
+      "batch_output_price": 5.00,
+      "search_price": 0.010,
       "search_free_tier": null
     },
     {
