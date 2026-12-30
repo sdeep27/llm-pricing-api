@@ -1,6 +1,7 @@
 # To Dos Remaining
 - Add image/vision input pricing (needs design discussion for cross-provider comparison)
 - ~~Decide how to handle the Artificial Analysis Intelligence Index rescale (gotcha 34)~~ — done 2026-11-07: rebased all scores onto AA Intelligence Index v5 from the AA API (19 real v5 scores, 23 flagged estimates, 11 deprecated → null), and switched the audit from scraping the leaderboard page to the API with an index-version gate. Details in sources.md gotcha 50.
+- ~~Rebase scores onto AA Intelligence Index v5.1 (gotcha 61)~~ — done 2026-12-30: 15 real v5.1 scores (highest effort level, e.g. Opus 5.6 Max 65 now above Fable 5.2 Max 62), 36 flagged estimates from a fit of v5→v5.1 over 12 anchors, deprecated-unscored and Argon → null
 
 # Operational notes
 - 2026-04-25: cron's `git push` had been failing silently for ~a week (3 audits stranded locally). Backlog pushed manually; auth method for cron now reconfigured so future runs push cleanly.
